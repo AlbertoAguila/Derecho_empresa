@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:portal.circe.es)",
+      "WebFetch(domain:www.juntadeandalucia.es)",
+      "WebFetch(domain:www.rmc.es)",
+      "Bash(python generar_documento.py)",
+      "Bash(pip install:*)",
+      "Bash(python -c \"from docx2pdf import convert; convert\\('Cuatro_Ases_Ingenieria_SL_Constitucion.docx', 'Cuatro_Ases_Ingenieria_SL_Constitucion.pdf'\\)\")"
+    ]
+  }
+}
